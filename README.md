@@ -29,7 +29,15 @@ python -m pip install winocr Pillow
 
 重启 WorkBuddy，之后直接说「继续领取」即可。
 
-### 方式二：独立命令行使用
+### 方式二：双击运行（不装 WorkBuddy）
+
+下载 [Release](https://github.com/jiayuan1s2x/qushui-vip-auto/releases) 里的
+`qushui-vip-auto-portable.zip`，解压后双击 **`直接运行.bat`**。
+
+首次运行会自动安装 `winocr` 和 `Pillow`，之后每次双击即可开跑。想停止就关掉窗口，
+或在文件夹里新建一个空文件 `STOP`。
+
+### 方式三：独立命令行使用
 
 ```bash
 git clone https://github.com/jiayuan1s2x/qushui-vip-auto.git
@@ -95,8 +103,10 @@ python scripts/probe.py
 
 ```
 qushui-vip-auto/
+├── 直接运行.bat                # 双击启动（不装 WorkBuddy）
 ├── SKILL.md                    # WorkBuddy 技能定义（技能模式必读）
 ├── scripts/
+│   ├── run_launcher.py         # 便携版启动器：查版本、装依赖、拉起主程序
 │   ├── auto_claim.py           # 主状态机
 │   ├── ocr_win.py              # Windows OCR 封装（复用事件循环）
 │   ├── win_auto.py             # Win32 截图 / 后台点击 / 图像工具
