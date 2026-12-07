@@ -22,7 +22,7 @@
 ### 方式一：作为 WorkBuddy 技能（推荐）
 
 ```bash
-git clone https://github.com/<your-name>/qushui-vip-auto.git \
+git clone https://github.com/jiayuan1s2x/qushui-vip-auto.git \
   "%USERPROFILE%\.workbuddy\skills\qushui-vip-auto"
 python -m pip install winocr Pillow
 ```
@@ -32,7 +32,7 @@ python -m pip install winocr Pillow
 ### 方式二：独立命令行使用
 
 ```bash
-git clone https://github.com/<your-name>/qushui-vip-auto.git
+git clone https://github.com/jiayuan1s2x/qushui-vip-auto.git
 cd qushui-vip-auto
 python -m pip install winocr Pillow
 python scripts/auto_claim.py --dry-run --once    # 先检测一次，确认能认出页面
